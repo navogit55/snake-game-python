@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+highscore.txt
+.DS_Store
+.idea/
+.vscode/
+.pytest_cache/
+.ruff_cache/
+*~
